@@ -35,7 +35,7 @@
       "${keyword}",
       "<img src=x onerror=alert(1)>"
     ],
-    "readme": "sha256:a36cd09398a5ed0c255d76656f51cfeffa2d9bcfe51d1aa31d467dc8727d5993"
+    "readme": "sha256:a1e9f36c86490db55c3f0a005bfb521568f2b6a487c9d473cb9bc3b7c3e244f4"
   },
   "tags": {
     "1.0.0": {
