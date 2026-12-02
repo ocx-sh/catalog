@@ -3,7 +3,7 @@
 # Canonical local + CI task surface. Every task wraps a plain npm script or an
 # ocx-provisioned tool (task/git-cliff/actionlint/lychee/gitleaks, pinned in
 # ocx.toml). `task verify` is the local equivalent of the CI quality gate; CI
-# runs the identical tasks through `ocx run -- task <name>` so local and CI
+# runs the identical tasks through `ocx exec -- task <name>` so local and CI
 # execute the same checks. Node dependencies come from `npm ci`: CI runs it as a
 # step; locally, `install` runs it when node_modules is missing or older than
 # package-lock.json (a no-op after CI's own `npm ci`).

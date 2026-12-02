@@ -6,7 +6,7 @@ name: ci
 # (task/actionlint/lychee/gitleaks/git-cliff, pinned in ocx.toml + ocx.lock)
 # and then runs the SAME `task` target a developer runs locally, so CI and
 # local execute identical checks (`task verify` is the four-gate local
-# equivalent). No `ocx run --` wrapper: setup-ocx ACTIVATES the project when
+# equivalent). No `ocx exec --` wrapper: setup-ocx ACTIVATES the project when
 # ocx.toml is present, exporting the pinned tools onto PATH for every
 # subsequent step — wrapping again would be redundant indirection.
 on:
