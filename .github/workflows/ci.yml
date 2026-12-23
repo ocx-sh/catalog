@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: npm ci
       - run: task lint
 
@@ -47,7 +47,7 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: npm ci
       - run: task typecheck
 
@@ -64,7 +64,7 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: npm ci
       # `task test` runs `npm test` (`vitest run --coverage`) at 100% branch/
       # function/line/statement thresholds (vitest.config.ts) and builds dist/
@@ -84,7 +84,7 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: npm ci
       # Pack-verification gate (`task pack-smoke`): npm pack -> publint -> attw
       # --pack -> install the tarball into a sandbox -> run the installed bin ->
@@ -112,7 +112,7 @@ jobs:
       - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020  # v7.0.0
         with:
           node-version: "24"
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: task check:no-file-deps
 
   workflows-lint:
@@ -129,7 +129,7 @@ jobs:
       # tool out of the package's own dependency graph, so setup-uv provides it
       # rather than ocx or npm. Same gate ocx-sh/index runs.
       - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6.8.0
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: task lint:workflows
 
   audit-signatures:
@@ -145,7 +145,7 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: npm ci
       # `task audit:signatures` verifies every resolved dependency's registry
       # signature against npm's public key — supply-chain check, independent of
@@ -166,7 +166,7 @@ jobs:
           fetch-depth: 0
       # actionlint, lychee, and gitleaks are all ocx-provisioned binaries — no
       # node toolchain or npm install is needed for this job.
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: task lint:actions
       - run: task lint:links
       - run: task secrets
@@ -184,7 +184,7 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: npm ci
       # `task quality:web` builds the fixture catalog sites and runs Lighthouse
       # CI (the four categories as errors), the C-017 page-budget probe, axe
