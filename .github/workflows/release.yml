@@ -63,7 +63,7 @@ jobs:
           # runtime artifacts, and a restored cache is a supply-chain write
           # into what gets published (zizmor cache-poisoning, high). CI keeps
           # its cache; a publish run pays the extra install instead.
-      - uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e  # v1
+      - uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821  # v1.4.2
       - run: npm ci
       - run: task lint
       - run: task typecheck
