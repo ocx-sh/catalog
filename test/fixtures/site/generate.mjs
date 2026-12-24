@@ -133,7 +133,7 @@ function plainReadme(ns, pkg, description) {
     "",
     "```sh",
     `ocx pull ${ns}/${pkg}@latest`,
-    `ocx run ${ns}/${pkg} -- --help`,
+    `ocx exec ${ns}/${pkg} -- --help`,
     "```",
     "",
     "## Highlights",

@@ -55,7 +55,7 @@ already open; the catalog covers everything before that.
 
 `taskfile.yml` (go-task, provisioned via `ocx.toml`/`ocx.lock`) is the
 canonical local + CI surface — CI runs the same `task <name>` a developer
-runs, byte for byte, so local and CI execute identical checks. No `ocx run --`
+runs, byte for byte, so local and CI execute identical checks. No `ocx exec --`
 prefix is needed there: `ocx-sh/setup-ocx` activates the project, which puts
 every tool `ocx.lock` pins on `PATH` for the steps that follow. The plain npm
 scripts still exist underneath; `task` wraps them.

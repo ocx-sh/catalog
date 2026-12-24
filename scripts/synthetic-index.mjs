@@ -32,7 +32,7 @@ function readme(ns, pkg, bytes) {
       "",
       "```sh",
       `ocx pull ${ns}/${pkg}@latest`,
-      `ocx run ${ns}/${pkg} -- --section ${section}`,
+      `ocx exec ${ns}/${pkg} -- --section ${section}`,
       "```",
       "",
       "- Pinned by digest.",
